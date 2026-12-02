@@ -16,7 +16,7 @@ We actively monitor and patch security vulnerabilities. The table below details 
 If you discover a security vulnerability within JPersist, we ask that you report it responsibly using one of the following methods:
 
 1. **GitHub Private Vulnerability Reporting (Preferred):** Go to the **Security** tab of this repository, click on **Vulnerability reporting**, and select **Report a vulnerability**. This keeps the disclosure private until a patch is ready.
-2. **Direct Email:** Alternatively, you can contact the maintainers directly at `yannickebongue@gmail.com`.
+2. **Direct Email:** Alternatively, you can contact the maintainers directly at [securty@jpersist.org](mailto:security@jpersist.org).
 
 ### Our Process
 
